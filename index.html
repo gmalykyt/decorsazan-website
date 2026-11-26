@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>دکورسازان غرب | ساخت کابینت و دکوراسیون داخلی</title>
+<meta name="description" content="دکورسازان غرب؛ طراحی، ساخت و نصب کابینت آشپزخانه، کمد دیواری و دکوراسیون داخلی با اندازه‌گیری رایگان.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚪</text></svg>">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap">
+<style>
+:root{
+  --bg:#f2f3f0; --ink:#1b2a26; --muted:#56635f; --pine:#1e3b34; --pine2:#2b5148;
+  --brass:#b8893c; --wood:#a9744a; --line:#d9dcd6; --card:#fff;
+}
+@media (prefers-color-scheme: dark){
+  :root{--bg:#121a18; --ink:#eef0ec; --muted:#a3afaa; --pine:#0c1513; --pine2:#1e3b34; --line:#2a3733; --card:#1a2522;}
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Vazirmatn',Tahoma,sans-serif;background:var(--bg);color:var(--ink);line-height:1.9;font-size:16px}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--brass);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{background:var(--pine);color:#fff}
+.nav{display:flex;justify-content:space-between;align-items:center;padding:16px 0}
+.logo{font-weight:800;font-size:20px}
+.logo span{color:var(--brass)}
+.nav a.call{background:var(--brass);color:#1b1408;padding:6px 16px;border-radius:6px;font-weight:600;font-size:14px}
+.hero{display:grid;gap:32px;padding:40px 0 64px;align-items:center}
+@media(min-width:760px){.hero{grid-template-columns:1.2fr 1fr}}
+.hero h1{font-size:clamp(30px,6vw,48px);font-weight:800;line-height:1.5}
+.hero p{margin-top:16px;color:#cfd9d5;max-width:46ch}
+.btns{display:flex;gap:12px;margin-top:28px;flex-wrap:wrap}
+.btn{padding:11px 24px;border-radius:6px;font-weight:600}
+.btn.main{background:var(--brass);color:#1b1408}
+.btn.ghost{border:1.5px solid #5d7a72;color:#fff}
+/* cabinet illustration */
+.cab{background:#d8c3a5;border:10px solid var(--wood);border-radius:6px;padding:10px;display:grid;grid-template-columns:1fr 1fr;gap:10px;max-width:360px;margin:0 auto;width:100%;box-shadow:0 20px 40px rgba(0,0,0,.35)}
+.cab div{aspect-ratio:3/4;background:linear-gradient(160deg,#2b5148,#1e3b34);border-radius:3px;position:relative;box-shadow:inset 0 0 0 4px rgba(255,255,255,.08)}
+.cab div::after{content:"";position:absolute;top:50%;width:5px;height:44px;background:var(--brass);border-radius:3px;transform:translateY(-50%)}
+.cab div:nth-child(odd)::after{left:10px}
+.cab div:nth-child(even)::after{right:10px}
+.cab .wide{grid-column:1/-1;aspect-ratio:auto;height:60px;background:linear-gradient(160deg,#b98a5e,#8e5f3b)}
+.cab .wide::after{display:none}
+section{padding:64px 0}
+h2{font-size:28px;font-weight:800;margin-bottom:8px}
+.sub{color:var(--muted);margin-bottom:32px;max-width:60ch}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.item{background:var(--card);border:1px solid var(--line);border-right:4px solid var(--brass);padding:20px;border-radius:4px}
+.item h3{font-size:17px;margin-bottom:6px}
+.item p{color:var(--muted);font-size:15px}
+.steps{background:var(--pine);color:#fff}
+.steps .sub{color:#b9c7c2}
+.steps ol{list-style:none;display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));counter-reset:s}
+.steps li{counter-increment:s;border-top:2px solid var(--brass);padding-top:12px}
+.steps li::before{content:counter(s,persian);color:var(--brass);font-weight:800;font-size:26px;display:block}
+.steps li b{display:block}
+.steps li span{color:#b9c7c2;font-size:15px}
+.contact{display:grid;gap:24px}
+@media(min-width:760px){.contact{grid-template-columns:1fr 1fr}}
+.box{background:var(--card);border:1px solid var(--line);padding:24px;border-radius:4px}
+.box p{margin-top:6px}
+.box a.tel{font-size:24px;font-weight:800;color:var(--wood)}
+.gal{display:grid;gap:10px;grid-template-columns:repeat(2,1fr)}
+@media(min-width:760px){.gal{grid-template-columns:repeat(4,1fr)}}
+.gal a{display:block;aspect-ratio:1;overflow:hidden;border-radius:4px;background:var(--line)}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}
+.gal a:hover img{transform:scale(1.05)}
+footer{background:var(--pine);color:#b9c7c2;text-align:center;padding:20px;font-size:14px}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="nav">
+      <div class="logo">دکورسازان <span>غرب</span></div>
+      <a class="call" href="tel:09127366280">تماس</a>
+    </div>
+    <div class="hero">
+      <div>
+        <h1>کابینتی که اندازه‌ی خانه‌ی شما ساخته می‌شود</h1>
+        <p>طراحی، ساخت و نصب کابینت آشپزخانه، کمد دیواری و دکوراسیون داخلی در تهران. اندازه‌گیری و مشاوره در محل رایگان است.</p>
+        <div class="btns">
+          <a class="btn main" href="#contact">درخواست اندازه‌گیری</a>
+          <a class="btn ghost" href="#services">خدمات ما</a>
+        </div>
+      </div>
+      <div class="cab" aria-hidden="true">
+        <div class="wide"></div>
+        <div></div><div></div>
+        <div></div><div></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <h2>خدمات ما</h2>
+    <p class="sub">هر پروژه با نقشه‌ی اختصاصی و متناسب با فضای شما اجرا می‌شود.</p>
+    <div class="grid">
+      <div class="item"><h3>کابینت آشپزخانه</h3><p>ساخت با MDF، هایگلس و ممبران، همراه با یراق‌آلات اصلی.</p></div>
+      <div class="item"><h3>کمد دیواری</h3><p>کمد ثابت و کشویی با تقسیم‌بندی داخلی بر اساس نیاز شما.</p></div>
+      <div class="item"><h3>تی‌وی‌وال و دکوراسیون</h3><p>طراحی و اجرای دیوار تلویزیون، کتابخانه و میز کنسول.</p></div>
+      <div class="item"><h3>سرویس و بازسازی</h3><p>تعویض درب و یراق، تعمیر و نوسازی کابینت‌های قدیمی.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="gallery">
+  <div class="wrap">
+    <h2>نمونه‌کارها</h2>
+    <p class="sub">چند نمونه از پروژه‌های اجرا‌شده. برای دیدن کارهای بیشتر به پیج اینستاگرام سر بزنید.</p>
+    <div class="gal">
+      <a href="gallery-1.jpg" target="_blank" rel="noopener"><img src="gallery-1.jpg" alt="کابینت سفید کلاسیک با جزیره و گرانیت مشکی" loading="lazy"></a>
+      <a href="gallery-2.jpg" target="_blank" rel="noopener"><img src="gallery-2.jpg" alt="کابینت طوسی مدرن با نورپردازی سقف" loading="lazy"></a>
+      <a href="gallery-3.jpg" target="_blank" rel="noopener"><img src="gallery-3.jpg" alt="کابینت سفید کلاسیک با کنده‌کاری و جزیره" loading="lazy"></a>
+      <a href="gallery-4.jpg" target="_blank" rel="noopener"><img src="gallery-4.jpg" alt="کابینت سفید با نورپردازی آبی" loading="lazy"></a>
+      <a href="gallery-5.jpg" target="_blank" rel="noopener"><img src="gallery-5.jpg" alt="کابینت سفید با نوار طلایی و نقش‌دار" loading="lazy"></a>
+      <a href="gallery-6.jpg" target="_blank" rel="noopener"><img src="gallery-6.jpg" alt="آشپزخانه و جا‌کفشی با چوب و سفید" loading="lazy"></a>
+      <a href="gallery-7.jpg" target="_blank" rel="noopener"><img src="gallery-7.jpg" alt="کابینت کلاسیک کرم با جزیره" loading="lazy"></a>
+      <a href="gallery-8.jpg" target="_blank" rel="noopener"><img src="gallery-8.jpg" alt="تی‌وی‌وال طوسی با نورپردازی" loading="lazy"></a>
+    </div>
+  </div>
+</section>
+
+<section class="steps">
+  <div class="wrap">
+    <h2>مراحل کار</h2>
+    <p class="sub">از اولین تماس تا نصب نهایی، مسیر روشن و بدون غافلگیری است.</p>
+    <ol>
+      <li><b>اندازه‌گیری</b><span>کارشناس به محل می‌آید و ابعاد را برداشت می‌کند.</span></li>
+      <li><b>طراحی و قیمت</b><span>نقشه و برآورد هزینه را قبل از شروع می‌گیرید.</span></li>
+      <li><b>ساخت</b><span>قطعات در کارگاه برش و مونتاژ می‌شوند.</span></li>
+      <li><b>نصب</b><span>نصب در محل و تحویل با بررسی نهایی.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>تماس با ما</h2>
+    <p class="sub">برای مشاوره و درخواست اندازه‌گیری تماس بگیرید.</p>
+    <div class="contact">
+      <div class="box">
+        <b>تلفن</b>
+        <p><a class="tel" href="tel:09127366280" dir="ltr">0912 736 6280</a></p>
+        <p>همه‌ی روزها، ۹ صبح تا ۸ شب</p>
+      </div>
+      <div class="box">
+        <b>اینستاگرام</b>
+        <p><a class="tel" href="https://www.instagram.com/dekor_sazan_gharb/" target="_blank" rel="noopener" dir="ltr">@dekor_sazan_gharb</a></p>
+        <p>نمونه‌کارها را در پیج ببینید. خدمات در تهران</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>© دکورسازان غرب. همه‌ی حقوق محفوظ است.</footer>
+</body>
+</html>
